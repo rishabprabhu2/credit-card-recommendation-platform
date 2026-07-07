@@ -2,6 +2,8 @@
 
 A full-stack recommendation platform that analyzes simulated spending profiles and recommends credit cards based on spending categories, travel habits, financial goals, and user feedback.
 
+Built an AI-powered credit card recommendation platform using Python, React, and REST APIs that analyzed 500+ simulated spending profiles to generate personalized card recommendations based on spending behavior, travel habits, and financial goals. Added feedback tracking and analytics dashboards monitoring 10+ KPIs, including recommendation accuracy, feature adoption, user engagement, average reward value, and conversion intent.
+
 ## Features
 
 - Generates 500+ simulated user spending profiles
@@ -47,7 +49,3 @@ Frontend runs at: http://localhost:5173
 - `POST /recommend` - Generate recommendations for a user profile
 - `POST /feedback` - Submit user feedback
 - `GET /analytics` - View product KPI dashboard metrics
-
-## Resume Description
-
-Built an AI-powered credit card recommendation platform using Python, React, and REST APIs that analyzed 500+ simulated spending profiles to generate personalized card recommendations based on spending behavior, travel habits, and financial goals. Added feedback tracking and analytics dashboards monitoring 10+ KPIs, including recommendation accuracy, feature adoption, user engagement, average reward value, and conversion intent.
